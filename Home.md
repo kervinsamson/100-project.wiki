@@ -1,5 +1,5 @@
 Temporary chat habang wala pa yung discord chat.
 
-Pakilagay dito ng discord accounts niyo.
+Pakilagay dito ng discord accounts niyo. Also, remember to hide the wiki page when done.
 
 Rufo: @perseverantdt
