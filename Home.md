@@ -4,3 +4,4 @@ Pakilagay dito ng discord accounts niyo. Also, remember to hide the wiki page wh
 
 Rufo: @perseverantdt
 FRG: @fr4nc23
+kebin: @kervi
